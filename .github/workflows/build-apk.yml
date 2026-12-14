@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'JOSH_INC_HUB_ANDROID_SOURCE(1).zip'
+      - 'JOSH_INC_HUB_ANDROID_MOBILE_FIX.zip'
 
 jobs:
   build:
@@ -33,7 +33,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract Android project
-        run: unzip -o 'JOSH_INC_HUB_ANDROID_SOURCE(1).zip'
+        run: unzip -o 'JOSH_INC_HUB_ANDROID_MOBILE_FIX.zip'
 
       - name: Build APK
         run: |
